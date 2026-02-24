@@ -1,0 +1,37 @@
+# ==========================================
+# Terraform
+
+*.tfstate
+*.tfstate.*
+
+# Secrets/Passwords)
+*.tfvars
+*.tfvars.json
+
+.terraform/
+.terraform.lock.hcl
+.terraform.tfstate.lock.info
+
+#  Error / Logs
+errored.tfstate
+
+# ==========================================
+# Docker & Apps
+# ==========================================
+#  Environment Variables (เ .env)
+.env
+.env.local
+
+# Docker logs
+*.log
+
+# ==========================================
+# OS & IDE
+# ==========================================
+# junk from Mac / Windows
+.DS_Store
+Thumbs.db
+
+# config of  IDE ( VS Code settings)
+.vscode/
+*.swp
